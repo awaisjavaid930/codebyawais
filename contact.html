@@ -25,6 +25,7 @@
 </head>
 
 <body class="contact-page bg-base-100 text-base-content antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-content">Skip to content</a>
 
   <header id="header" class="sticky top-0 z-50 border-b border-base-300 bg-base-100/85 backdrop-blur">
     <div class="navbar mx-auto max-w-6xl px-4">
@@ -61,7 +62,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
 
     <section class="bg-dots border-b border-base-300">
       <div class="mx-auto max-w-4xl px-4 py-16 text-center" data-aos="fade-up">
@@ -105,14 +106,14 @@
           <div class="card-body gap-4">
             <h2 class="card-title">Send me a message</h2>
             <div class="grid gap-4 md:grid-cols-2">
-              <label class="form-control w-full"><span class="label-text mb-1 text-sm font-medium">Your name</span>
+              <label class="flex w-full flex-col gap-1"><span class="text-sm font-medium">Your name</span>
                 <input type="text" name="name" class="input input-bordered w-full" placeholder="Jane Doe" required></label>
-              <label class="form-control w-full"><span class="label-text mb-1 text-sm font-medium">Your email</span>
+              <label class="flex w-full flex-col gap-1"><span class="text-sm font-medium">Your email</span>
                 <input type="email" name="email" class="input input-bordered w-full" placeholder="jane@company.com" required></label>
             </div>
-            <label class="form-control w-full"><span class="label-text mb-1 text-sm font-medium">Subject</span>
+            <label class="flex w-full flex-col gap-1"><span class="text-sm font-medium">Subject</span>
               <input type="text" name="subject" class="input input-bordered w-full" placeholder="Project enquiry" required></label>
-            <label class="form-control w-full"><span class="label-text mb-1 text-sm font-medium">Message</span>
+            <label class="flex w-full flex-col gap-1"><span class="text-sm font-medium">Message</span>
               <textarea name="message" rows="6" class="textarea textarea-bordered w-full" placeholder="Tell me about your project…" required></textarea></label>
             <div class="card-actions items-center justify-between">
               <p class="text-xs text-base-content/60">This opens your email app with the message pre-filled.</p>
