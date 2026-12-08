@@ -1,215 +1,397 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="codebyawais">
 
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Awais Javaid | Laravel & Vue.js Full Stack Developer</title>
-  <meta name="description"
-    content="Awais Javaid - Experienced Laravel and Vue.js Full Stack Developer with 6+ years of expertise in building scalable web applications.">
-  <meta name="keywords"
-    content="Laravel Developer, Vue.js Developer, Full Stack Developer, Freelance Developer, Web Development">
+  <meta name="description" content="Awais Javaid — Laravel &amp; Vue.js Full Stack Developer with 6+ years of experience building hospital, HR and mobile systems with Laravel, Inertia, Vue, React, Quasar and Capacitor.">
+  <meta name="keywords" content="Laravel Developer, Vue.js Developer, Full Stack Developer, Inertia.js, React, Quasar, Capacitor, Laravel Octane, Laravel Horizon, Laravel Reverb, Freelance Developer, Lahore, Pakistan">
+  <meta name="author" content="Awais Javaid">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Awais Javaid | Laravel & Vue.js Full Stack Developer">
+  <meta property="og:description" content="Awais Javaid — Laravel &amp; Vue.js Full Stack Developer with 6+ years of experience building hospital, HR and mobile systems with Laravel, Inertia, Vue, React, Quasar and Capacitor.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230969da%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2242%22%20font-family%3D%22monospace%22%20font-size%3D%2228%22%20font-weight%3D%22700%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3E%26lt%3B%2F%26gt%3B%3C%2Ftext%3E%3C%2Fsvg%3E">
 
-  <!-- Favicons -->
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cardo:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-    rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
 </head>
 
-<body class="index-page">
-  
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+<body class="index-page bg-base-100 text-base-content antialiased">
 
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html" class="active">Home<br></a></li>
+  <header id="header" class="sticky top-0 z-50 border-b border-base-300 bg-base-100/85 backdrop-blur">
+    <div class="navbar mx-auto max-w-6xl px-4">
+      <div class="navbar-start">
+        <div class="dropdown lg:hidden">
+          <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Open menu"><i class="bi bi-list text-2xl"></i></button>
+          <ul tabindex="0" class="menu dropdown-content z-10 mt-3 w-56 rounded-box border border-base-300 bg-base-100 p-2 shadow-lg">
+            <li><a href="index.html" class="menu-active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="px-2 font-mono text-lg font-bold tracking-tight" aria-label="Awais Javaid — home">
+          <span class="text-primary">&lt;</span>awais<span class="text-primary">/&gt;</span>
+        </a>
+      </div>
+
+      <nav class="navbar-center hidden lg:flex" aria-label="Main">
+        <ul class="menu menu-horizontal gap-1 font-medium">
+          <li><a href="index.html" class="menu-active">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-      <div class="header-social-links">
-        <a href="https://github.com/awaisjavaid930"><i class="bi bi-github"></i></a>
-        <a href="https://www.upwork.com/freelancers/awaisj24?mp_source=share" class="facebook"><i
-            class="bi bi-briefcase"></i></a>
-        <a href="https://www.linkedin.com/in/awais-javaid-fullstackdeveloper-vuejs-javascript-web-development/"><i
-            class="bi bi-linkedin"></i></a>
-
+      <div class="navbar-end gap-1">
+        <a href="https://github.com/awaisjavaid930" class="btn btn-ghost btn-sm btn-square hidden sm:inline-flex" aria-label="GitHub" target="_blank" rel="noopener"><i class="bi bi-github text-lg"></i></a>
+        <a href="https://www.linkedin.com/in/awais-javaid-fullstackdeveloper-vuejs-javascript-web-development/" class="btn btn-ghost btn-sm btn-square hidden sm:inline-flex" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="bi bi-linkedin text-lg"></i></a>
+        <a href="https://www.upwork.com/freelancers/awaisj24?mp_source=share" class="btn btn-ghost btn-sm btn-square hidden sm:inline-flex" aria-label="Upwork" target="_blank" rel="noopener"><i class="bi bi-briefcase text-lg"></i></a>
+        <a href="contact.html" class="btn btn-primary btn-sm ml-1">Hire me</a>
       </div>
     </div>
   </header>
 
-  <main class="main">
+  <main>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero section">
+    <!-- Hero -->
+    <section id="hero" class="bg-dots border-b border-base-300">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 lg:grid-cols-2 lg:py-24">
+        <div data-aos="fade-up">
+          <span class="badge badge-success badge-outline gap-2 py-3 font-mono text-xs"><span class="size-2 animate-pulse rounded-full bg-success"></span> Available for freelance &amp; remote work</span>
+          <h1 class="mt-5 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+            Hi, I'm <span class="text-primary">Awais Javaid</span>.<br>
+            <span class="text-base-content/80">Laravel &amp; Vue.js</span> full-stack developer.
+          </h1>
+          <p class="mt-5 max-w-xl text-lg text-base-content/70">
+            6+ years building production systems — a hospital management platform with <strong class="text-base-content">50K+ records</strong>,
+            an HR system for <strong class="text-base-content">200+ staff</strong>, real-time chat, and mobile apps live on Google Play.
+            I design, build, deploy and lead teams.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="mailto:awaisjavaid93@gmail.com" class="btn btn-primary"><i class="bi bi-envelope"></i> Hire me</a>
+            <a href="#work" class="btn btn-outline">View my work</a>
+            <a href="https://resumelink.co/awais-javaid" class="btn btn-ghost" target="_blank" rel="noopener"><i class="bi bi-file-earmark-person"></i> View resume</a>
+          </div>
+        </div>
 
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-6 text-center" data-aos="fade-up" data-aos-delay="100">
-            <h2>
-              <span>I'm </span>
-              <span class="underlight">Awais Javaid</span>
-              <span>, a Full-Stack Developer specializing in Laravel & Vue.js</span>
-            </h2>
-            <p>
-              With over <strong>6 years of experience in Laravel</strong> and <strong>2 years in Vue.js</strong>, I
-              craft robust, scalable, and user-friendly web applications. I thrive on turning complex problems into
-              elegant solutions and delivering high-quality software that drives results.
-            </p>
-            <a href="mailto:awaisjavaid93@gmail.com" class="btn-get-started">Available for Hire</a>
+        <div data-aos="fade-up" data-aos-delay="150">
+          <div class="mockup-code w-full border border-base-300 bg-neutral text-neutral-content shadow-xl">
+            <pre data-prefix="$"><code>whoami</code></pre>
+            <pre data-prefix=">" class="text-emerald-400"><code>awais-javaid · team lead · full-stack</code></pre>
+            <pre data-prefix="$"><code>cat stack.txt</code></pre>
+            <pre data-prefix=">" class="text-sky-300"><code>Laravel · Inertia · Vue · React</code></pre>
+            <pre data-prefix=">" class="text-sky-300"><code>Quasar · Capacitor · Redis · Reverb</code></pre>
+            <pre data-prefix="$"><code>php artisan octane:start</code></pre>
+            <pre data-prefix=">" class="text-amber-300"><code>Server ready ✓</code></pre>
           </div>
         </div>
       </div>
+    </section>
 
-    </section><!-- /Hero Section -->
-
-    <!-- Gallery Section -->
-    <section id="gallery" class="gallery section">
-
-      <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center">
-
-          <!-- <div class="col-xl-3 col-lg-4 col-md-6">
-            <div class="gallery-item h-100">
-              <img src="assets/img/portfolio/estate/code.png" class="img-fluid" alt="">
-              <div class="gallery-links d-flex align-items-center justify-content-center">
-                <a href="assets/img/portfolio/estate/home.png" title="Estate First" class="glightbox preview-link"><i
-                    class="bi bi-arrows-angle-expand"></i></a>
-              </div>
-            </div>
-          </div> -->
-
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <div class="gallery-item h-100">
-              <img src="assets/img/portfolio/arbt.png" class="img-fluid" alt="">
-              <div class="gallery-links d-flex align-items-center justify-content-center">
-                <a href="assets/img/portfolio/arbt2.png" title="Arbt Hospital" class="glightbox preview-link"><i
-                    class="bi bi-arrows-angle-expand"></i></a>
-              </div>
-            </div>
-          </div><!-- End Gallery Item -->
-
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <div class="gallery-item h-100">
-              <img src="assets/img/portfolio/dynamicgccorp.png" class="img-fluid" alt="">
-              <div class="gallery-links d-flex align-items-center justify-content-center">
-                <a href="assets/img/portfolio/dynamicgccorp1.png" title="Dynamic GC Corp" class="glightbox preview-link"><i
-                    class="bi bi-arrows-angle-expand"></i></a>
-              </div>
-            </div>
-          </div><!-- End Gallery Item -->
-
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <div class="gallery-item h-100">
-              <img src="assets/img/portfolio/crm-taskgo.png" class="img-fluid" alt="">
-              <div class="gallery-links d-flex align-items-center justify-content-center">
-                <a href="assets/img/portfolio/hr-taskgo1.png" title="Taskgo CRM" class="glightbox preview-link"><i
-                    class="bi bi-arrows-angle-expand"></i></a>
-              </div>
-            </div>
-          </div><!-- End Gallery Item -->
-
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <div class="gallery-item h-100">
-              <img src="assets/img/portfolio/soft-legal.png" class="img-fluid" alt="">
-            </div>
-          </div><!-- End Gallery Item -->
-
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <div class="gallery-item h-100">
-              <img src="assets/img/portfolio/nodesol-edu.png" class="img-fluid" alt="">
-              <div class="gallery-links d-flex align-items-center justify-content-center">
-                <a href="assets/img/portfolio/nodesol.edu1.png" title="NodeSol Education" class="glightbox preview-link"><i
-                    class="bi bi-arrows-angle-expand"></i></a>
-              </div>
-            </div>
-          </div><!-- End Gallery Item -->
-
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <div class="gallery-item h-100">
-              <img src="assets/img/portfolio/hr-taskgo.png" class="img-fluid" alt="">
-            </div>
-          </div><!-- End Gallery Item -->
-
-          <!-- <div class="col-xl-3 col-lg-4 col-md-6">
-            <div class="gallery-item h-100">
-              <img src="assets/img/portfolio/mychex.png" class="img-fluid" alt="">
-              <div class="gallery-links d-flex align-items-center justify-content-center">
-                <a href="assets/img/portfolio/mychex1.png" title="Mychex" class="glightbox preview-link"><i
-                    class="bi bi-arrows-angle-expand"></i></a>
-              </div>
-            </div>
-          </div> -->
-
+    <!-- Stats -->
+    <section id="stats" class="border-b border-base-300">
+      <div class="mx-auto max-w-6xl px-4 py-10">
+        <div class="stats stats-vertical w-full border border-base-300 sm:stats-horizontal" data-aos="fade-up">
+          <div class="stat"><div class="stat-title">Experience</div><div class="stat-value text-primary">6+ yrs</div><div class="stat-desc">Laravel &amp; Vue.js</div></div>
+          <div class="stat"><div class="stat-title">Hospital system</div><div class="stat-value text-primary">50K+</div><div class="stat-desc">records in production</div></div>
+          <div class="stat"><div class="stat-title">HR system</div><div class="stat-value text-primary">200+</div><div class="stat-desc">registered staff users</div></div>
+          <a href="#apps" class="stat hover:bg-base-200"><div class="stat-title">Mobile apps</div><div class="stat-value text-primary">3 apps</div><div class="stat-desc">live on Google Play</div></a>
         </div>
-
       </div>
+    </section>
 
-    </section><!-- /Gallery Section -->
+    <!-- Stack -->
+    <section id="stack">
+      <div class="mx-auto max-w-6xl px-4 py-20">
+        <div class="mb-10" data-aos="fade-up">
+          <p class="eyebrow">// stack</p>
+          <h2 class="mt-1 text-3xl font-bold tracking-tight">What I work with</h2>
+          <p class="mt-2 max-w-2xl text-base-content/70">From Laravel back-ends to Vue/React front-ends, mobile apps and the servers they run on.</p>
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="card border border-base-300 bg-base-100" data-aos="fade-up" data-aos-delay="0">
+            <div class="card-body gap-4 p-6">
+              <div class="flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary"><i class="bi bi-server text-xl"></i></span>
+                <h3 class="font-semibold">Backend</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Laravel</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Octane</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Horizon</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Redis cache</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Reverb (WebSockets)</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">REST APIs</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Queues & jobs</span>
+              </div>
+            </div>
+          </div>
+          <div class="card border border-base-300 bg-base-100" data-aos="fade-up" data-aos-delay="80">
+            <div class="card-body gap-4 p-6">
+              <div class="flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary"><i class="bi bi-window-stack text-xl"></i></span>
+                <h3 class="font-semibold">Frontend</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Vue.js</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">React</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Inertia.js</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Laravel Blade</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">JavaScript</span>
+              </div>
+            </div>
+          </div>
+          <div class="card border border-base-300 bg-base-100" data-aos="fade-up" data-aos-delay="160">
+            <div class="card-body gap-4 p-6">
+              <div class="flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary"><i class="bi bi-phone text-xl"></i></span>
+                <h3 class="font-semibold">Mobile</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Quasar</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Capacitor</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Google Play publishing</span>
+              </div>
+            </div>
+          </div>
+          <div class="card border border-base-300 bg-base-100" data-aos="fade-up" data-aos-delay="240">
+            <div class="card-body gap-4 p-6">
+              <div class="flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary"><i class="bi bi-cloud-check text-xl"></i></span>
+                <h3 class="font-semibold">Servers & Cloud</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">AWS EC2</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">AWS RDS</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">DigitalOcean</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Contabo VPS</span>
+                <span class="badge badge-ghost border-base-300 font-mono text-xs">Linux deployment</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="mt-6 text-sm text-base-content/70" data-aos="fade-up">
+          Three ways to ship the web: <strong>classic Laravel</strong> (Blade), <strong>Laravel + Inertia + Vue</strong>, and <strong>Laravel + Inertia + React</strong> — I pick what fits the project.
+        </p>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="border-t border-base-300 bg-base-200">
+      <div class="mx-auto max-w-6xl px-4 py-20">
+        <div class="mb-10" data-aos="fade-up">
+          <p class="eyebrow">// portfolio</p>
+          <h2 class="mt-1 text-3xl font-bold tracking-tight">Selected work</h2>
+          <p class="mt-2 max-w-2xl text-base-content/70">Real projects in production. Click a screenshot to preview.</p>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="0">
+            <a href="assets/img/portfolio/arbt2.png" class="glightbox group relative block" data-gallery="portfolio" data-title="ARBT Hospital Management System" aria-label="Preview ARBT Hospital Management System">
+              <img src="assets/img/portfolio/arbt.png" width="1366" height="768" loading="lazy" alt="ARBT Hospital Management System screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Healthcare · Live</span>
+              <h3 class="card-title text-lg">ARBT Hospital Management System</h3>
+              <p class="text-sm text-base-content/70">HIMS for Al-Rehmat Benevolent Trust handling 50K+ records — patients, doctors, appointments, OPD, pathology and revenue dashboards.</p>
+              <div class="card-actions mt-2"><a href="https://hims.arbthospital.com/login" class="btn btn-sm btn-outline btn-primary" target="_blank" rel="noopener">Visit live <i class="bi bi-box-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="100">
+            <a href="assets/img/portfolio/ecomsociety.png" class="glightbox group relative block" data-gallery="portfolio" data-title="Ecom Society" aria-label="Preview Ecom Society">
+              <img src="assets/img/portfolio/ecomsociety.png" width="1926" height="890" loading="lazy" alt="Ecom Society screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Members platform · Live</span>
+              <h3 class="card-title text-lg">Ecom Society</h3>
+              <p class="text-sm text-base-content/70">Membership platform with a separate user panel and admin panel.</p>
+              <div class="flex flex-wrap gap-1.5"><span class="badge badge-ghost border-base-300 font-mono text-xs">Laravel</span><span class="badge badge-ghost border-base-300 font-mono text-xs">Inertia</span><span class="badge badge-ghost border-base-300 font-mono text-xs">Vue.js</span><span class="badge badge-ghost border-base-300 font-mono text-xs">Admin: Laravel + React</span></div>
+              <div class="card-actions mt-2"><a href="https://members.ecomsociety.com/join" class="btn btn-sm btn-outline btn-primary" target="_blank" rel="noopener">Visit live <i class="bi bi-box-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="200">
+            <a href="assets/img/portfolio/taboo-tv.png" class="glightbox group relative block" data-gallery="portfolio" data-title="Taboo.tv" aria-label="Preview Taboo.tv">
+              <img src="assets/img/portfolio/taboo-tv.png" width="1926" height="890" loading="lazy" alt="Taboo.tv screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Streaming platform · Live</span>
+              <h3 class="card-title text-lg">Taboo.tv</h3>
+              <p class="text-sm text-base-content/70">Web app with email/password, one-time-code, Google and Apple sign-in.</p>
+              <div class="flex flex-wrap gap-1.5"><span class="badge badge-ghost border-base-300 font-mono text-xs">Laravel</span><span class="badge badge-ghost border-base-300 font-mono text-xs">Inertia</span><span class="badge badge-ghost border-base-300 font-mono text-xs">Vue.js</span></div>
+              <div class="card-actions mt-2"><a href="https://app.taboo.tv/sign-in" class="btn btn-sm btn-outline btn-primary" target="_blank" rel="noopener">Visit live <i class="bi bi-box-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="0">
+            <a href="assets/img/portfolio/football.png" class="glightbox group relative block" data-gallery="portfolio" data-title="Football Automation Scraper" aria-label="Preview Football Automation Scraper">
+              <img src="assets/img/portfolio/football.png" width="1926" height="890" loading="lazy" alt="Football Automation Scraper screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Automation · Scraping</span>
+              <h3 class="card-title text-lg">Football Automation Scraper</h3>
+              <p class="text-sm text-base-content/70">Automation scraper script that collects match schedules, leagues and channel data and keeps a daily football agenda up to date.</p>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="100">
+            <a href="assets/img/portfolio/hr-taskgo1.png" class="glightbox group relative block" data-gallery="portfolio" data-title="TaskgoHQ" aria-label="Preview TaskgoHQ">
+              <img src="assets/img/portfolio/hr-taskgo.png" width="1366" height="768" loading="lazy" alt="TaskgoHQ screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">HR · Staff management</span>
+              <h3 class="card-title text-lg">TaskgoHQ</h3>
+              <p class="text-sm text-base-content/70">HR platform used by 200+ registered staff members.</p>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="200">
+            <a href="assets/img/portfolio/hr-taskgo1.png" class="glightbox group relative block" data-gallery="portfolio" data-title="Taskgo CRM" aria-label="Preview Taskgo CRM">
+              <img src="assets/img/portfolio/crm-taskgo.png" width="1366" height="768" loading="lazy" alt="Taskgo CRM screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">CRM</span>
+              <h3 class="card-title text-lg">Taskgo CRM</h3>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="0">
+            <a href="assets/img/portfolio/dynamicgccorp1.png" class="glightbox group relative block" data-gallery="portfolio" data-title="Dynamic GC Corp" aria-label="Preview Dynamic GC Corp">
+              <img src="assets/img/portfolio/dynamicgccorp.png" width="1366" height="768" loading="lazy" alt="Dynamic GC Corp screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Web application</span>
+              <h3 class="card-title text-lg">Dynamic GC Corp</h3>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="100">
+            <a href="assets/img/portfolio/nodesol.edu1.png" class="glightbox group relative block" data-gallery="portfolio" data-title="NodeSol Education" aria-label="Preview NodeSol Education">
+              <img src="assets/img/portfolio/nodesol-edu.png" width="1366" height="768" loading="lazy" alt="NodeSol Education screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Education</span>
+              <h3 class="card-title text-lg">NodeSol Education</h3>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="200">
+            <a href="assets/img/portfolio/soft-legal.png" class="glightbox group relative block" data-gallery="portfolio" data-title="Soft Legal" aria-label="Preview Soft Legal">
+              <img src="assets/img/portfolio/soft-legal.png" width="1366" height="768" loading="lazy" alt="Soft Legal screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Legal</span>
+              <h3 class="card-title text-lg">Soft Legal</h3>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="0">
+            <a href="https://aniwatchtv.blog/" target="_blank" rel="noopener" class="flex aspect-video w-full items-center justify-center bg-dots" aria-label="Visit AniWatch TV"><i class="bi bi-play-circle text-6xl text-primary/70"></i></a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Web project · Live</span>
+              <h3 class="card-title text-lg">AniWatch TV</h3>
+              <div class="card-actions mt-2"><a href="https://aniwatchtv.blog/" class="btn btn-sm btn-outline btn-primary" target="_blank" rel="noopener">Visit live <i class="bi bi-box-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <!-- Add new portfolio projects here: copy an <article class="card …"> block above. -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Mobile apps -->
+    <section id="apps">
+      <div class="mx-auto max-w-6xl px-4 py-20">
+        <div class="mb-10" data-aos="fade-up">
+          <p class="eyebrow">// mobile apps</p>
+          <h2 class="mt-1 text-3xl font-bold tracking-tight">Mobile apps</h2>
+          <p class="mt-2 max-w-2xl text-base-content/70">Android apps and games published on Google Play.</p>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="0">
+            <a href="assets/img/portfolio/abc123.png" class="glightbox group relative block" data-gallery="portfolio" data-title="ABC Kids – Alphabets &amp; Phonics" aria-label="Preview ABC Kids – Alphabets &amp; Phonics">
+              <img src="assets/img/portfolio/abc123.png" width="1926" height="890" loading="lazy" alt="ABC Kids – Alphabets &amp; Phonics screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Android app · Google Play</span>
+              <h3 class="card-title text-lg">ABC Kids – Alphabets &amp; Phonics</h3>
+              <p class="text-sm text-base-content/70">Kids learning app for alphabets and phonics. 4.9★ rating, 5K+ downloads.</p>
+              <div class="card-actions mt-2"><a href="https://play.google.com/store/apps/details?id=com.hatchstudio.abc123" class="btn btn-sm btn-outline btn-primary" target="_blank" rel="noopener">View on Google Play <i class="bi bi-google-play"></i></a></div>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="100">
+            <a href="assets/img/portfolio/kids-painting.png" class="glightbox group relative block" data-gallery="portfolio" data-title="Drawing &amp; Coloring Games Kids" aria-label="Preview Drawing &amp; Coloring Games Kids">
+              <img src="assets/img/portfolio/kids-painting.png" width="1926" height="890" loading="lazy" alt="Drawing &amp; Coloring Games Kids screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Android app · Google Play</span>
+              <h3 class="card-title text-lg">Drawing &amp; Coloring Games Kids</h3>
+              <p class="text-sm text-base-content/70">Drawing and coloring game for kids. 100+ downloads.</p>
+              <div class="card-actions mt-2"><a href="https://play.google.com/store/apps/details?id=com.hatchstudio.kidspainting" class="btn btn-sm btn-outline btn-primary" target="_blank" rel="noopener">View on Google Play <i class="bi bi-google-play"></i></a></div>
+            </div>
+          </article>
+          <article class="card overflow-hidden border border-base-300 bg-base-100 transition hover:-translate-y-1 hover:shadow-lg" data-aos="fade-up" data-aos-delay="200">
+            <a href="assets/img/portfolio/royal-smash.png" class="glightbox group relative block" data-gallery="portfolio" data-title="Royal Smash! Puzzle Ball Game" aria-label="Preview Royal Smash! Puzzle Ball Game">
+              <img src="assets/img/portfolio/royal-smash.png" width="1926" height="890" loading="lazy" alt="Royal Smash! Puzzle Ball Game screenshot" class="aspect-video w-full object-cover object-top">
+              <span class="absolute inset-0 flex items-center justify-center bg-neutral/50 opacity-0 transition group-hover:opacity-100"><i class="bi bi-arrows-angle-expand text-3xl text-white"></i></span>
+            </a>
+            <div class="card-body gap-2 p-5">
+              <span class="badge badge-outline badge-primary badge-sm font-mono">Android game · Google Play</span>
+              <h3 class="card-title text-lg">Royal Smash! Puzzle Ball Game</h3>
+              <p class="text-sm text-base-content/70">Physics puzzle ball game. 100+ downloads.</p>
+              <div class="card-actions mt-2"><a href="https://play.google.com/store/apps/details?id=com.hatchstudio.puzzlehop" class="btn btn-sm btn-outline btn-primary" target="_blank" rel="noopener">View on Google Play <i class="bi bi-google-play"></i></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta">
+      <div class="mx-auto max-w-4xl px-4 py-20 text-center" data-aos="fade-up">
+        <h2 class="text-3xl font-bold tracking-tight">Have a project in mind?</h2>
+        <p class="mx-auto mt-3 max-w-xl text-base-content/70">Web app, mobile app, or a system that needs to scale — let's talk about it.</p>
+        <div class="mt-6 flex flex-wrap justify-center gap-3">
+          <a href="contact.html" class="btn btn-primary">Get in touch</a>
+          <a href="https://wa.me/923234860871" class="btn btn-outline" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+          <a href="https://resumelink.co/awais-javaid" class="btn btn-ghost" target="_blank" rel="noopener"><i class="bi bi-file-earmark-person"></i> Resume</a>
+        </div>
+      </div>
+    </section>
 
   </main>
 
-  <footer id="footer" class="footer">
-
-    <div class="container">
-      <div class="copyright text-center">
-        <p>
-          © <span>Copyright</span> <strong class="px-1 sitename">Awais Javaid</strong> <span>All Rights Reserved</span>
-        </p>
+  <footer id="footer" class="border-t border-base-300 bg-base-200">
+    <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4 py-10 text-sm sm:flex-row sm:justify-between">
+      <div class="text-center sm:text-left">
+        <p class="font-mono font-bold"><span class="text-primary">&lt;</span>awais<span class="text-primary">/&gt;</span></p>
+        <p class="mt-1 text-base-content/70">© <span id="year">2026</span> Awais Javaid · Laravel &amp; Vue.js Full Stack Developer</p>
       </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/awaisjavaid930"><i class="bi bi-github"></i></a>
-        <a href="https://www.upwork.com/freelancers/awaisj24?mp_source=share"><i class="bi bi-briefcase"></i></a>
-        <a href="https://www.linkedin.com/in/awais-javaid-fullstackdeveloper-vuejs-javascript-web-development/"><i
-            class="bi bi-linkedin"></i></a>
-      </div>
-      <div class="credits">
-        Designed by <a href="https://bootstrapmade.com/">Awais Javaid</a>
+      <div class="flex items-center gap-1">
+        <a href="mailto:awaisjavaid93@gmail.com" class="btn btn-ghost btn-sm btn-circle" aria-label="Email"><i class="bi bi-envelope text-lg"></i></a>
+        <a href="https://github.com/awaisjavaid930" class="btn btn-ghost btn-sm btn-circle" aria-label="GitHub" target="_blank" rel="noopener"><i class="bi bi-github text-lg"></i></a>
+        <a href="https://www.linkedin.com/in/awais-javaid-fullstackdeveloper-vuejs-javascript-web-development/" class="btn btn-ghost btn-sm btn-circle" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="bi bi-linkedin text-lg"></i></a>
+        <a href="https://www.upwork.com/freelancers/awaisj24?mp_source=share" class="btn btn-ghost btn-sm btn-circle" aria-label="Upwork" target="_blank" rel="noopener"><i class="bi bi-briefcase text-lg"></i></a>
       </div>
     </div>
-
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
+  <button id="scroll-top" class="scroll-top btn btn-primary btn-circle shadow-lg" aria-label="Back to top"><i class="bi bi-arrow-up-short text-2xl"></i></button>
 
-  <!-- Preloader -->
-  <div id="preloader">
-    <div class="line"></div>
-  </div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
-
 </body>
 
 </html>
